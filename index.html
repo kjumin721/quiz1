@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내가 좋아하는 음식</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>내가 좋아하는 음식</h1>
+    <p>음식을 누르면 소개가 나옵니다.</p>
+  </header>
+
+  <main>
+    <nav id="menu" aria-label="음식 목록"></nav>
+
+    <article id="detail" aria-live="polite">
+      <div id="food-emoji" aria-hidden="true"></div>
+      <h2 id="food-name"></h2>
+      <p id="food-description"></p>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
