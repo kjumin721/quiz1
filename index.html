@@ -3,23 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>내가 좋아하는 음식</title>
+  <title>오늘의 메뉴와 좋아하는 아이돌</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>내가 좋아하는 음식</h1>
-    <p>음식을 누르면 소개가 나옵니다.</p>
+    <h1>오늘의 메뉴와 좋아하는 아이돌</h1>
   </header>
 
   <main>
-    <nav id="menu" aria-label="음식 목록"></nav>
+    <section class="card">
+      <h2>끼니별 추천 메뉴</h2>
+      <label for="meal">끼니 선택</label>
+      <select id="meal">
+        <option value="breakfast">아침</option>
+        <option value="lunch">점심</option>
+        <option value="dinner">저녁</option>
+      </select>
+      <ul id="menu-list" class="item-list" aria-live="polite"></ul>
+    </section>
 
-    <article id="detail" aria-live="polite">
-      <div id="food-emoji" aria-hidden="true"></div>
-      <h2 id="food-name"></h2>
-      <p id="food-description"></p>
-    </article>
+    <section class="card">
+      <h2>좋아하는 아이돌</h2>
+      <ul id="idol-list" class="item-list"></ul>
+    </section>
   </main>
 
   <script src="script.js"></script>
